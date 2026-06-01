@@ -30,6 +30,5 @@ This HR Analytics Dashboard was developed in Power BI to analyze employee attrit
 
 ## Live Dashboard
 🔗 https://tanyakumari8312-star.github.io/HR-Analytics--Dashboard/
-
 ## Author
 Tanya Kumari
